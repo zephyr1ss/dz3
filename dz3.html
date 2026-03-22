@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial scale=1.0" >
+    <title>Форма регистрации</title>
+</head>
+<body>  
+    <h1>Форма регистрации</h1>
+    <form action="#" method="post">
+        <label for="name">Имя:</label><br>
+        <input type="text" placeholder="Лиза" name="name" id="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" placeholder="mail@mail.ru" name="email" id="email" required><br><br>
+
+        <label for="pswd">Пароль:</label><br>
+        <input type="password" placeholder="admin12345" name=" pswd" id="  pswd" required><br><br>
+
+        <label for="age">Возраст:</label><br>
+        <input type="number" placeholder="18" name="age" id="age"><br><br>
+
+        <label>Пол:</label><br>
+        <input type="radio" value="Male" name="gender"> Мужской
+        <input type="radio" value="Female" name="gender"> Женский<br><br>
+
+
+        <label>Город:</label><br>
+        <select name="city">
+            <option value="tomsk">Томск</option>
+            <option value="seversk">Северск</option>
+            <option value="la">Лос-Анджелес</option>
+        </select><br><br>
+
+        <input type="checkbox"> Принимаю пользовательское соглашение<br><br>
+
+        <label>О cебе:</label><br>
+        <textarea rows="10" cols="20" placeholder="Введите текст"></textarea><br><br>
+
+        <button type="submit">
+            Отправить форму
+        </button>
+        <button type="Reset">
+            Очистить форму
+        </button>
+    </form>
+
+</body>
+</html>
